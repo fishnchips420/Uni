@@ -1,0 +1,33 @@
+Ecco le **risposte corrette** del test “Simulazione OFA di matematica”:
+
+1️⃣ d) ( x > -4 )
+2️⃣ a) due soluzioni reali e distinte
+3️⃣ c) 3 e -2
+4️⃣ b) se il discriminante è non negativo
+5️⃣ d) 6
+6️⃣ c) ( y - x + 1 = 0 )
+7️⃣ a) in un punto
+8️⃣ c) circonferenza di centro (2; 3)
+9️⃣ b) 3
+10️⃣ b) sempre crescente
+11️⃣ c) 2
+12️⃣ a) primo coefficiente
+13️⃣ a) retta parallela all’asse delle ascisse
+14️⃣ c) le rette parallele all’asse delle ascisse non hanno coefficiente angolare ❌ (falsa)
+15️⃣ a) base × altezza
+16️⃣ b) Ortocentro
+17️⃣ c) relazione tra due insiemi
+18️⃣ c) equazioni di secondo grado con discriminante > 0
+19️⃣ b) teorema di Talete
+20️⃣ c) ente primitivo
+21️⃣ a) cateto = ipotenusa × seno angolo opposto
+22️⃣ a) 1
+23️⃣ d) ( x^2 + y^2 = 1 )
+24️⃣ c) ( c = 0 )
+25️⃣ b) ( \log_a x = y )
+26️⃣ a) isoscele
+27️⃣ d) nessuna delle precedenti
+28️⃣ c) può essere suriettiva
+29️⃣ b) sono equivalenti
+30️⃣ c) nessuna retta tangente
+
